@@ -38,7 +38,7 @@ Issues with [MISP](https://github.com/MISP/MISP/) itself (application problems u
 ## History
 
 ### Dec 7
-- misp-2.5.5.4
+- misp-2.5.54
 
 ### Nov 24
 - misp-modules-3.1.6
