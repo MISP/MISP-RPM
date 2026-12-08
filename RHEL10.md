@@ -12,7 +12,7 @@
 ```
 dnf install https://dl.fedoraproject.org/pub/epel/epel-release-latest-10.noarch.rpm
 dnf install https://rpms.remirepo.net/enterprise/remi-release-10.rpm
-dnf install https://repo.misp-project.ch/yum/misp9/misp-release-latest.el10.noarch.rpm
+dnf install https://repo.misp-project.ch/yum/misp10/misp-release-latest.el10.noarch.rpm
 ```
 
 ## install misp and misp-python-virtualenv
