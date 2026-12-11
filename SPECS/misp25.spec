@@ -76,7 +76,7 @@ Requires:	%{phpbasever}-php-pecl-zip, %{phpbasever}-php-pecl-redis6, %{phpbaseve
 Requires:	%{phpbasever}-php-pecl-gnupg, %{phpbasever}-php-pecl-ssdeep, %{phpbasever}-php-process
 Requires:	%{phpbasever}-php-pecl-apcu, %{phpbasever}-php-brotli, %{phpbasever}-php-pecl-rdkafka
 Requires:	%{phpbasever}-php-pecl-simdjson
-Requires:	supervisor, faup, gtcaca
+Requires:	supervisor
 Requires:	misp-python-virtualenv = %{version}-%{release}
 
 # redis / valkey depending on rhel version
