@@ -39,7 +39,7 @@
 %endif
 
 Name:		misp
-Version:	2.5.54
+Version:	2.5.55
 Release: 	1%{?dist}
 Summary:	MISP - malware information sharing platform
 
@@ -295,6 +295,9 @@ if [ SELINUXSTATUS != 'Disabled' ]; then
 fi
 
 %changelog
+* Fri Dec 11 2026 Andreas Muehlemann <amuehlem@gmail.com> - 2.5.55
+- update to 2.5.55
+
 * Mon Dec 7 2026 Andreas Muehlemann <amuehlem@gmail.com> - 2.5.54
 - update to 2.5.54
 
