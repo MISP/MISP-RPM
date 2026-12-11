@@ -9,7 +9,7 @@ This project will deliver you with a simple and reproducible way to install [MIS
 We provide two different flavors of RPMs for MISP. You should decide for one of them and stick to it for as long as possible. We don't provide any help to change between one or the other, a fresh installation is recommended to change from one to the other.
 
 ## MISP 3.0
-MISP 3.0 was release on December 10th. This is a major upgrade for MISP with many internal changes. Please make sure you read the [documentation](https://www.misp-project.org/2026/12/10/misp.3.0.0.released.html/#upgrading-from-misp-2) first, before upgrading.
+MISP 3.0 was release on December 10th. This is a major upgrade for MISP with many internal changes. Please make sure you read the [upgrade documentation](https://www.misp-project.org/2026/12/10/misp.3.0.0.released.html/#upgrading-from-misp-25) first, before upgrading.
 
 For RHEL9 MISP3 needs PHP8.3 which must be enabled using Application Streams
 ```
