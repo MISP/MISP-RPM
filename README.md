@@ -11,6 +11,11 @@ We provide two different flavors of RPMs for MISP. You should decide for one of 
 ## MISP 3.0
 MISP 3.0 was release on December 10th. This is a major upgrade for MISP with many internal changes. Please make sure you read the [documentation](https://www.misp-project.org/2026/12/10/misp.3.0.0.released.html/#upgrading-from-misp-2) first, before upgrading.
 
+For RHEL9 MISP3 needs PHP8.3 which must be enabled using Application Streams
+```
+sudo dnf module enable php:8.3
+```
+
 As RHEL8 is officially end of life, we'll not provide any RPMS for MISP 3 for RHEL8. MISP3 packages for RHEL9 and RHEL10 are available.
 
 ## RHEL only installation
