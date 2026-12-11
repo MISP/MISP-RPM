@@ -30,6 +30,16 @@ See [INSTALL_full.md](INSTALL_full.md) for the full installation with modules an
 
 **As RHEL8 is officially end of life, we recommend to upgrade to RHEL9 or RHEL10**
 
+## Upgrading
+Upgrading MISP via the RPMS is usually a straight forward step.
+- take a DB backup
+- intall the new packages
+- access the webgui, this will start the necessary db upgrade scripts
+- check for issues
+
+### Upgrading from 2.5 to 3.0
+The upgrade from MISP 2.5 to MISP 3.0 is not completely straight forward, please read the [upgrade instructions](https://www.misp-project.org/2026/12/10/misp.3.0.0.released.html/#upgrading-from-misp-25) first to make sure the system has enough disk space available for the database upgrade!
+
 ## Reporting issues
 Any issues regarding setting up a MISP instance using the provided RPMs, can be reported here.
 
