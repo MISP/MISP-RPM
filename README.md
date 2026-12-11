@@ -8,6 +8,11 @@ This project will deliver you with a simple and reproducible way to install [MIS
 
 We provide two different flavors of RPMs for MISP. You should decide for one of them and stick to it for as long as possible. We don't provide any help to change between one or the other, a fresh installation is recommended to change from one to the other.
 
+## MISP 3.0
+MISP 3.0 was release on December 10th. This is a major upgrade for MISP with many internal changes. Please make sure you read the [documentation](https://www.misp-project.org/2026/12/10/misp.3.0.0.released.html/#upgrading-from-misp-2) first, before upgrading.
+
+As RHEL8 is officially end of life, we'll not provide any RPMS for MISP 3 for RHEL8. MISP3 packages for RHEL9 and RHEL10 are available.
+
 ## RHEL only installation
 
 This RPMs work with a clean Red Hat installation. There are no external repositories like EPEL, Remi PHP or others needed. They only rely on optional official RHEL repositories and software collections - you'll obviously need a valid RedHat subscription attached. Due to external dependencies in [MISP-Modules](https://github.com/MISP/misp-modules) this project can't control, we'll not provide a RPM for the modules. Just a single MISP instance is provided.
