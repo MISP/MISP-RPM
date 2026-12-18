@@ -32,7 +32,7 @@
 %endif
 
 Name:		misp
-Version:	3.0.0
+Version:	3.0.1
 Release:	1%{?dist}
 Summary:	MISP - malware information sharing platform
 
@@ -282,5 +282,8 @@ if [ SELINUXSTATUS != 'Disabled' ]; then
 fi
 
 %changelog
+* Fri Dec 18 2026 Andreas Muehlemann <amuehlem@gmail.com> - 3.0.1
+- version 3.0.1
+
 * Wed Dec 9 2026 Andreas Muehlemann <amuehlem@gmail.com> - 3.0.0
 - first version for MISP3, based on the work from MISP 2.5
