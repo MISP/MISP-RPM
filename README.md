@@ -57,6 +57,11 @@ Issues with [MISP](https://github.com/MISP/MISP/) itself (application problems u
 
 ## History
 
+### Dec 18 2026
+- misp-2.5.56
+- misp-3.0.1
+- misp-modules-3.1.9
+
 ### Dec 11 2026
 - [misp-3.0.0](https://github.com/MISP/MISP/releases/tag/v3.0.0), read the [upgrade instructions](https://www.misp-project.org/2026/12/10/misp.3.0.0.released.html/#upgrading-from-misp-25) before upgrading! 
 - misp-2.5.55
